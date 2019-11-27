@@ -10,6 +10,4 @@ Por ser um projeto razoavelmente complexo, tentamos fazer associações com toda
 * A virtualização de sistemas operacionais, para podermos utilizar o Ubuntu ou outra distribuição Linux conforme solicitação do professor Eduardo, foi essencial. Como muitos da equipe não utilizam Linux no seu dia-a-dia, os laboratórios com os professores Eduardo e Fábio foram primordiais.
 * Da Análise de Algoritmos, ministrada pelo professor Ricardo Feliciano, utilizamos a análise da correção e a análise da complexidade. Precisamos otimizar a utilização do hardware para simular processamento paralelo com leds. 
 
-Abaixo, uma imagem da equipe reunida durante a fase de desenvolvimento.
-
-[Equipe]https://uploaddeimagens.com.br/images/002/517/263/original/Capturar.PNG?1574870843
+Agradecemos à todos pelo apoio.
