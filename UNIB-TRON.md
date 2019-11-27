@@ -12,4 +12,4 @@ Por ser um projeto razoavelmente complexo, tentamos fazer associações com toda
 
 Abaixo, uma imagem da equipe reunida durante a fase de desenvolvimento.
 
-[Equipe](https://uploaddeimagens.com.br/imagens/capturar-png-a2a4fcf6-bf98-488a-9137-4a49eae96ff3)
+[Equipe]https://uploaddeimagens.com.br/images/002/517/263/original/Capturar.PNG?1574870843
